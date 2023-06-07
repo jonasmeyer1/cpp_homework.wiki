@@ -1,7 +1,7 @@
 ```
 Author: jonasmeyer1
-Branch: example-task
-Commit: 16f7ebbbae8eed6650d71585f4c1638f2140ebf2
+Branch: homework1
+Commit: c55937eceef2b60a05b99eaa428f8bf050555dde
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
